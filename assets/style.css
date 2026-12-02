@@ -1,7 +1,8 @@
 /* Palette
    navy-900 #0b1736  deep navy, hero start
    navy-700 #142a5c  navy, headings
-   syup-red #d7263d  SYUP.ai red, accent + hero end
+   orange   #f58426  Knicks orange, accent + hero end
+   orange-d #b5560a  orange for text on white (4.6:1)
    paper    #f7f8fb  cool page white
    ink      #1a2033  body text
    slate    #5b6478  secondary text
@@ -9,8 +10,8 @@
 :root {
   --navy-900: #0b1736;
   --navy-700: #142a5c;
-  --red: #d7263d;
-  --red-dark: #b01d31;
+  --orange: #f58426;
+  --orange-dark: #b5560a;
   --paper: #f7f8fb;
   --ink: #1a2033;
   --slate: #5b6478;
@@ -30,14 +31,14 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 p { margin: 0 0 .75em; }
-a { color: var(--navy-700); text-decoration-color: rgba(215, 38, 61, .55); text-underline-offset: .18em; text-decoration-thickness: 1px; }
-a:hover { color: var(--red-dark); text-decoration-color: currentColor; }
-:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: 2px; }
+a { color: var(--navy-700); text-decoration-color: rgba(245, 132, 38, .55); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--orange-dark); text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; border-radius: 2px; }
 
 .skip { position: absolute; left: -999px; top: 0; padding: .5rem 1rem; background: #fff; z-index: 10; }
 .skip:focus { left: 1rem; top: 1rem; }
 
-/* Hero: full-bleed photo on the right, dissolving into the navy-to-red field */
+/* Hero: full-bleed photo on the right, dissolving into the navy-to-orange field */
 .hero {
   position: relative;
   overflow: hidden;
@@ -46,8 +47,8 @@ a:hover { color: var(--red-dark); text-decoration-color: currentColor; }
   display: flex;
   align-items: center;
   background:
-    radial-gradient(90% 120% at 100% 100%, rgba(215, 38, 61, .85) 0%, rgba(215, 38, 61, 0) 60%),
-    linear-gradient(120deg, var(--navy-900) 0%, var(--navy-700) 60%, #3a2150 100%);
+    radial-gradient(90% 120% at 100% 100%, rgba(245, 132, 38, .85) 0%, rgba(245, 132, 38, 0) 60%),
+    linear-gradient(120deg, var(--navy-900) 0%, var(--navy-700) 60%, #3b3058 100%);
 }
 .hero-photo {
   position: absolute;
@@ -60,7 +61,7 @@ a:hover { color: var(--red-dark); text-decoration-color: currentColor; }
   -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.55) 22%, #000 48%);
           mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.55) 22%, #000 48%);
 }
-/* colour wash that ties the photo into the palette: navy from the left, SYUP red at the bottom edge */
+/* colour wash that ties the photo into the palette: navy from the left, orange at the bottom edge */
 .hero::after {
   content: "";
   position: absolute;
@@ -68,7 +69,7 @@ a:hover { color: var(--red-dark); text-decoration-color: currentColor; }
   pointer-events: none;
   background:
     linear-gradient(to right, rgba(11, 23, 54, .92) 0%, rgba(11, 23, 54, .55) 38%, rgba(11, 23, 54, 0) 62%),
-    linear-gradient(to top, rgba(215, 38, 61, .55) 0%, rgba(215, 38, 61, 0) 28%);
+    linear-gradient(to top, rgba(245, 132, 38, .55) 0%, rgba(245, 132, 38, 0) 28%);
 }
 .hero-inner {
   position: relative;
@@ -106,28 +107,6 @@ a:hover { color: var(--red-dark); text-decoration-color: currentColor; }
 }
 .links a:hover { background: rgba(255, 255, 255, .16); border-color: #fff; color: #fff; }
 
-/* The learning agent (About section) */
-.agent { margin: 2rem 0 0; max-width: 30rem; }
-.agent canvas {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  border-radius: 10px;
-  background: linear-gradient(135deg, var(--navy-900), var(--navy-700));
-  cursor: pointer;
-}
-.agent figcaption {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: .6rem;
-  font-size: .8125rem;
-  color: var(--slate);
-  font-variant-numeric: tabular-nums;
-}
-.agent .hint { color: #8a92a6; white-space: nowrap; }
-
 /* Main */
 main, footer { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
 main section {
@@ -158,12 +137,12 @@ h2 {
   font-size: .8125rem;
   font-weight: 500;
   text-decoration: none;
-  color: var(--red-dark);
-  border: 1px solid rgba(215, 38, 61, .35);
+  color: var(--orange-dark);
+  border: 1px solid rgba(245, 132, 38, .35);
   border-radius: 4px;
   padding: .1rem .5rem;
 }
-.tags a:hover { background: var(--red); border-color: var(--red); color: #fff; }
+.tags a:hover { background: var(--orange-dark); border-color: var(--orange-dark); color: #fff; }
 
 /* Timeline (experience, education): genuinely chronological */
 .timeline li {
@@ -201,7 +180,7 @@ footer {
             mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
   }
   .hero::after {
-    background: linear-gradient(to top, rgba(215, 38, 61, .35) 0%, rgba(215, 38, 61, 0) 30%);
+    background: linear-gradient(to top, rgba(245, 132, 38, .35) 0%, rgba(245, 132, 38, 0) 30%);
   }
   .hero-inner { margin-top: -3.5rem; padding-top: 0; }
   main section { grid-template-columns: 1fr; gap: 1rem; padding: 2.25rem 0; }
@@ -209,7 +188,6 @@ footer {
 }
 @media (max-width: 30rem) {
   .timeline li { grid-template-columns: 1fr; gap: .15rem; }
-  .agent figcaption { flex-direction: column; gap: .15rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }

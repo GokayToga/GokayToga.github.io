@@ -1,5 +1,5 @@
 // Tabular Q-learning in a small grid world.
-// The agent starts bottom-left and learns the shortest path to the red goal.
+// The agent starts bottom-left and learns the shortest path to the orange goal.
 // Cell color shows the learned state value V(s) = max_a Q(s, a); faint arrows show the greedy policy.
 (function () {
   const canvas = document.getElementById("grid");
@@ -68,9 +68,9 @@
     status.textContent = `Episode ${episode}${last}. Exploring ${Math.round(eps * 100)}%.`;
   }
 
-  // Color: deep navy (unknown / low value) through to SYUP red (high value)
+  // Color: deep navy (unknown / low value) through to Knicks orange (high value)
   function mix(t) {
-    const a = [16, 30, 70], b = [215, 38, 61];
+    const a = [16, 30, 70], b = [245, 132, 38];
     const c = a.map((v, i) => Math.round(v + (b[i] - v) * t));
     return `rgb(${c[0]},${c[1]},${c[2]})`;
   }
@@ -95,7 +95,7 @@
     }
     // goal
     const gx = goal[0] * CELL + CELL / 2, gy = goal[1] * CELL + CELL / 2;
-    ctx.fillStyle = "#d7263d";
+    ctx.fillStyle = "#f58426";
     ctx.fillRect(goal[0] * CELL + 2, goal[1] * CELL + 2, CELL - 4, CELL - 4);
     ctx.strokeStyle = "#fff"; ctx.lineWidth = 2;
     ctx.beginPath(); ctx.arc(gx, gy, CELL * 0.18, 0, Math.PI * 2); ctx.stroke();
