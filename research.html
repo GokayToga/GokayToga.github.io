@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Gokay Toga</title>
+  <meta name="description" content="Research by Gokay Toga on robot learning, human oversight of robots, and VR.">
+  <meta property="og:title" content="Gokay Toga">
+  <meta property="og:description" content="Reinforcement learning, imitation learning and robotics. MSc CS at KIT, founding engineer at SYUP.ai.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23142a5c'/%3E%3Cstop offset='1' stop-color='%23f58426'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='white' text-anchor='middle'%3EGT%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="page-head">
+    <nav class="site-nav" aria-label="Main">
+      <a class="brand" href="index.html">Gokay Toga</a>
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="assets/Gokay_Toga_CV.pdf">CV</a></li>
+      </ul>
+    </nav>
+    <div class="title-block">
+      <h1>Research</h1>
+      <p>Robot learning, human oversight of robots, and virtual reality.</p>
+    </div>
+  </header>
+
+  <main id="main" class="single">
+    <article class="entry">
+      <h3><a href="https://alr-kit.de/">Autonomous Learning Robots Lab (ALR)</a>, Karlsruhe Institute of Technology</h3>
+      <p class="meta">Oct 2025 – Sep 2026</p>
+      <p class="role">Research Intern in <a href="https://alr.iar.kit.edu/21_65.php">Prof. Gerhard Neumann</a>'s group</p>
+      <p class="project">Project: Human oversight of multiple autonomous robot manipulators</p>
+      <ul>
+        <li>Worked on intervention-based imitation learning, where a person takes over a robot mid-task and those corrections become training data for the policy.</li>
+        <li>Built the VR interface for supervising several robot manipulators at once, so an operator can inspect a robot's camera views or a point cloud of its workspace.</li>
+        <li>Co-developed the multi-robot intervention system: the operator watches a shared overview, requests control of one robot, and corrects it through kinesthetic teaching, a VR motion controller or a FACTR teleoperation arm.</li>
+        <li>Second author of <a href="https://supervise-intervene-improve.github.io"><strong>Supervise, Intervene, Improve</strong></a>, which compares desktop and VR supervision interfaces and reuses the targeted corrections for offline policy updates.</li>
+      </ul>
+      <figure class="figure">
+        <a href="assets/papers/supervise-intervene-improve.png"><img src="assets/papers/supervise-intervene-improve.png" alt="Overview of Supervise, Intervene, Improve: an operator supervises many robots, intervenes on one with a control interface, and the corrections update the policy offline." width="1800" height="801" loading="lazy"></a>
+        <figcaption>Supervise, Intervene, Improve: from spotting a robot at risk to correcting it and updating the policy.</figcaption>
+      </figure>
+    </article>
+
+    <article class="entry">
+      <h3><a href="https://www.tedu.edu.tr/en">TED University</a>, Ankara</h3>
+      <p class="meta">Undergraduate research</p>
+      <p class="role">With <a href="https://avesis.tedu.edu.tr/tolga.capin">Prof. Tolga Çapın</a></p>
+      <p class="project">Project: Cybersickness detection from eye and head tracking</p>
+      <ul>
+        <li>Harmonized three VR datasets (real walking in a maze, five simulated environments, and seated joystick steering over terrain) into one benchmark: 14 shared eye and head signals in 30-second windows, 6,401 windows from 84 participants.</li>
+        <li>Designed two evaluation protocols: participant-held-out splits, where no person appears in more than one split, and a chronological split with a purge gap between blocks.</li>
+        <li>Compared seven neural architectures across both protocols and three seeds (42 runs), reporting both regression and AUC.</li>
+        <li>First author of <a href="https://doi.org/10.1109/ACCESS.2026.3755914"><strong>VRC-3PO</strong></a>, published in <em>IEEE Access</em>. The <a href="https://github.com/GokayToga/VRC-3PO">code</a> is open source.</li>
+      </ul>
+      <figure class="figure">
+        <a href="assets/papers/vrc-3po.png"><img src="assets/papers/vrc-3po.png" alt="VRC-3PO pipeline: Maze, Simulations and Terrain datasets are harmonized, then evaluated with participant-held-out and purged blocked splits across seven architectures." width="1800" height="685" loading="lazy"></a>
+        <figcaption>VRC-3PO: three VR datasets harmonized into one benchmark with two evaluation protocols.</figcaption>
+      </figure>
+    </article>
+
+    <article class="entry">
+      <h3>Other projects</h3>
+      <ul>
+        <li><a href="https://github.com/GokayToga/ThermalNet"><strong>ThermalNet</strong></a>: deep feature matching between RGB and thermal images, for low-light and low-texture scenes.</li>
+        <li><a href="https://github.com/GokayToga/FloodNet_Challange-GT"><strong>FloodNet</strong></a>: ten-class flood segmentation with U-Net and PSPNet for the FloodNet Challenge, using resampling, class weights and Dice loss against class imbalance.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    <p>Reach me at <a href="mailto:gokay@syup.ai">gokay@syup.ai</a> or <a href="mailto:goekay.toga@student.kit.edu">goekay.toga@student.kit.edu</a>.</p>
+    <p class="muted">© 2026 Gokay Toga</p>
+  </footer>
+</body>
+</html>
