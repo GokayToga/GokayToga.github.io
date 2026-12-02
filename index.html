@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=4">
+  <link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -44,7 +44,7 @@
   </header>
 
   <main id="main">
-    <section aria-labelledby="about">
+    <section class="lead" aria-labelledby="about">
       <h2 id="about">About</h2>
       <div class="body">
         <p>I'm an MSc Computer Science student at the <a href="https://www.kit.edu">Karlsruhe Institute of Technology</a> and the founding engineer at <a href="https://syup.ai">SYUP.ai</a>, where I lead development of the company's core AI products and own its technology end to end.</p>
@@ -53,7 +53,7 @@
       </div>
     </section>
 
-    <section aria-labelledby="interests">
+    <section class="joined" aria-labelledby="interests">
       <h2 id="interests">Research interests</h2>
       <div class="body">
         <ul class="interests">
@@ -66,7 +66,7 @@
       </div>
     </section>
 
-    <section aria-labelledby="news">
+    <section class="news-band" aria-labelledby="news">
       <h2 id="news">News</h2>
       <ul class="body timeline news">
         <li>
@@ -78,6 +78,34 @@
           <div><p><a href="https://doi.org/10.1109/ACCESS.2026.3755914">VRC-3PO</a>, our cross-participant benchmark for cybersickness detection, is published in <em>IEEE Access</em>. The <a href="https://github.com/GokayToga/VRC-3PO">code</a> is open source.</p></div>
         </li>
       </ul>
+    </section>
+
+    <section class="after-band" aria-labelledby="pubs">
+      <h2 id="pubs">Publications</h2>
+      <div class="body">
+      <ol class="pub-list compact" reversed>
+        <li class="pub">
+          <a class="thumb" href="assets/papers/supervise-intervene-improve.png"><img src="assets/papers/supervise-intervene-improve.png" alt="Graphical abstract of Supervise, Intervene, Improve" width="1800" height="801" loading="lazy"></a>
+          <div>
+            <p class="title">Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators</p>
+            <p class="authors">E. U. Dincer, <strong>G. Toga</strong>, A. A. Yavuz, A. Nick, B. Deml, G. Neumann</p>
+            <p class="venue"><em>arXiv preprint arXiv:2612.02316</em>, Dec 2026</p>
+            <p class="note">Built the VR interface and co-developed the multi-robot intervention system.</p>
+            <p class="tags"><a href="https://arxiv.org/abs/2612.02316">arXiv</a><a href="https://supervise-intervene-improve.github.io">Website</a></p>
+          </div>
+        </li>
+        <li class="pub">
+          <a class="thumb" href="assets/papers/vrc-3po.png"><img src="assets/papers/vrc-3po.png" alt="Graphical abstract of VRC-3PO" width="1800" height="685" loading="lazy"></a>
+          <div>
+            <p class="title">VRC-3PO: A Cross-Participant Temporal Benchmark for Cybersickness Detection From Eye and Head Tracking Across Three VR Settings</p>
+            <p class="authors"><strong>G. Toga</strong>, T. Capin</p>
+            <p class="venue"><em>IEEE Access</em>, Nov 2026</p>
+            <p class="tags"><a href="https://doi.org/10.1109/ACCESS.2026.3755914">DOI</a><a href="https://github.com/GokayToga/VRC-3PO">Code</a></p>
+          </div>
+        </li>
+      </ol>
+        <p class="see-all"><a class="more" href="publications.html">See all publications</a></p>
+      </div>
     </section>
 
     <section aria-labelledby="edu">
